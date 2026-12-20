@@ -1,39 +1,30 @@
-![Header](https://github.com/AnasNihal/AnasNihal/raw/main/banner.png)
+# Ahammed Anas Nihal
 
-## 👋 Hello!
+**Full-stack developer · Kerala, India**
 
-Full Stack Developer and AI builder focused on creating real-world products, AI systems, and automation. I work with JavaScript and Python across web, mobile, APIs, and AI/ML, with a focus on building practical, reliable systems and shipping ideas into working products.
+I build web applications with React, TypeScript and Django. I also build Python tools for running AI workflows locally. My favorite problems involve what happens between a user action and a result, from a payment confirmation to a model calling a tool.
 
-## 📲 Connect with me
+[Portfolio](https://anasnihal-portfoliio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ahammed-anas-nihal-8772b1220/) · [Email](mailto:anasnihal03@gmail.com)
 
-[![Twitter](https://img.shields.io/badge/Twitter-@anasnihalx-informational?style=flat&color=informational&logo=twitter)](https://twitter.com/anasnihalx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anas%20Nihal-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahammed-anas-nihal-8772b1220/)
-[![Instagram](https://img.shields.io/badge/Instagram-codelikeanss._-informational?style=flat&color=informational&logo=instagram)](https://www.instagram.com/codelikeanss._/)
-[![Dev.to](https://img.shields.io/badge/Dev.to-anasnihal-informational?style=flat&color=informational&logo=dev.to)](https://dev.to/anasnihal)
-[![Email](https://img.shields.io/badge/Email-anasnihal03@gmail.com-informational?style=flat&color=informational&logo=gmail)](mailto:anasnihal03@gmail.com)
+## Selected work
 
-## 💻 Interesting Projects
-[![Home Service](https://github-stats-extended.vercel.app/api/pin/?username=AnasNihal&repo=Home-client-worker&theme=dark)](https://github.com/AnasNihal/Home-client-worker)
-[![Matirial-ui](https://github-stats-extended.vercel.app/api/pin/?username=AnasNihal&repo=Matirial-ui&theme=dark)](https://github.com/AnasNihal/Matirial-ui)
-## 🛠️ Technologies & Tools
+### [Olton](https://github.com/AnasNihal/Home-client-worker) · Home services marketplace
 
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&color=informational&logo=javascript)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&color=informational&logo=typescript)
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&color=informational&logo=python)
-![](https://img.shields.io/badge/Code-React-informational?style=flat&color=informational&logo=react)
-![](https://img.shields.io/badge/Code-Next.js-informational?style=flat&color=informational&logo=next.js)
-![](https://img.shields.io/badge/Code-Node.js-informational?style=flat&color=informational&logo=node.js)
-![](https://img.shields.io/badge/Code-Django-informational?style=flat&color=informational&logo=django)
-![](https://img.shields.io/badge/Code-Java-informational?style=flat&color=informational&logo=java)
-![](https://img.shields.io/badge/Tool-MongoDB-informational?style=flat&color=warning&logo=mongodb)
-![](https://img.shields.io/badge/Tool-PostgreSQL-informational?style=flat&color=warning&logo=postgresql)
-![](https://img.shields.io/badge/Tool-MySQL-informational?style=flat&color=warning&logo=mysql)
-![](https://img.shields.io/badge/Tool-Firebase-informational?style=flat&color=warning&logo=firebase)
-![](https://img.shields.io/badge/Tool-TailwindCSS-informational?style=flat&color=warning&logo=tailwind-css)
-![](https://img.shields.io/badge/Tool-Docker-informational?style=flat&color=warning&logo=docker)
-![](https://img.shields.io/badge/Tool-Git-informational?style=flat&color=warning&logo=git)
-![](https://img.shields.io/badge/Tool-Postman-informational?style=flat&color=warning&logo=postman)
-![](https://img.shields.io/badge/Tool-Linux-informational?style=flat&color=warning&logo=linux)
+I built the booking flow across three roles. Customers can pay through Stripe or choose to pay later. Workers update job status, and administrators can trace bookings and payments through the dashboard.
 
-## 📊 Statistics
-[![Anas's github stats](https://github-stats-extended.vercel.app/api?username=AnasNihal&theme=dark&count_private=true)](https://github.com/stats-organization/github-stats-extended)
+[Explore the Django API](https://github.com/AnasNihal/Home-client-worker/tree/HEAD/back-end/HomeApp) · [Read the tests](https://github.com/AnasNihal/Home-client-worker/blob/HEAD/back-end/HomeApp/tests.py) · [View CI runs](https://github.com/AnasNihal/Home-client-worker/actions)
+
+### [Aegis](https://github.com/AnasNihal/aegis-orchestration-engine) · Local AI orchestration
+
+I'm building a Python engine that separates model selection from tool execution. The engine checks tool permissions and validates inputs. Mocked provider tests let you explore the behavior without downloading a model.
+
+[Explore the engine](https://github.com/AnasNihal/aegis-orchestration-engine/tree/HEAD/src/aegis_engine) · [Read the tool tests](https://github.com/AnasNihal/aegis-orchestration-engine/blob/HEAD/tests/test_tools.py)
+
+| More projects | Engineering focus |
+| --- | --- |
+| [Eco Connect](https://github.com/AnasNihal/Eco-connect) | Real-time chat in Next.js. Supabase delivers message updates and tracks typing, while LiveKit handles calls. |
+| [Mation](https://github.com/AnasNihal/mation) | An Instagram automation prototype that connects comment triggers to messaging rules using TypeScript and Prisma. |
+
+## Currently building
+
+**Replay** is a local Python debugging prototype. It records the response from a simulated payment, reproduces a failed checkout, then runs a corrected handler against the same response without requesting a second payment.
