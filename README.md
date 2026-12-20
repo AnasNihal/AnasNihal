@@ -25,6 +25,19 @@ I build web applications with React, TypeScript and Django. I also build Python 
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://www.healthweb.in/">Healthweb ↗</a></h3>
+<p>Hospital teams can update their website from a phone, publishing announcements, tenders and reports from one dashboard.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://www.solar1erp.com/">Solar1 ERP ↗</a></h3>
+<p>Solar installers can track each job from the first quote through installation, invoicing and follow-up service.</p>
+</td>
+</tr>
+</table>
+
 ## Currently building
 
 ### Replay &nbsp; · &nbsp; Backend time-travel debugger &nbsp; `In progress`
